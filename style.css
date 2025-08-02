@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: black;
+  padding: 20px;
+  margin: 0;
+  padding: 0;
+  /* background-image: url("https://i0.wp.com/picjumbo.com/wp-content/uploads/digital-art-dark-natural-scenery-with-a-large-sun-and-another-planet-free-image.jpeg?w=600&quality=80"); 
+  background-size: cover;       
+  background-repeat: no-repeat; 
+  background-position: center;    
+  height: 110vh;  */
+}
+
+header{
+  background-color:black ;
+  color: rgb(65, 64, 64);
+  padding: 20px;
+  text-align: center;
+}
+
+.About-and-project{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-left: 20px;
+  padding-right: 20px;
+  gap: 30px;
+}
+
+.left{
+  max-width: 50%;
+  height: auto;
+}
+footer {
+  background-color: #1f1e1e;
+  padding:10px 10px;
+  display: flex;
+  flex-direction: row;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.u1{
+    display: inline-block;
+    border-bottom: 2px solid red;
+    padding-bottom: 2px;
+}
+
+.u2{
+    display: inline-block;
+    border-bottom: 2px solid rgb(255, 149, 0);
+    padding-bottom: 2px;
+}
+
+.u3{
+    display: inline-block;
+    border-bottom: 2px solid rgb(255, 238, 0);
+    padding-bottom: 2px;
+}
+
+.social-icons{
+    gap: 20px;
+    cursor: pointer;
+    font-size: 30px ;
+    padding-left: 1000px;
+}
+
+.sub1{
+    display: inline-block;
+    border: 3px solid red;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding: 3px;
+   
+}
+
+.sub2{
+    display: inline-block;
+    border: 3px solid rgb(255, 149, 0);
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding: 3px;
+   
+}
+
+.sub3{
+    display: inline-block;
+    border: 3px solid rgb(255, 238, 0);
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding: 3px;
+   
+}
+.dark {
+  color:rgb(187, 181, 181) ;
+  text-decoration: none;
+}
+
+.light{
+    color: white;
+}
+
+.contact{
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+main {
+  margin-top: 30px;
+}
+
+section {
+  margin-bottom: 30px;
+  background-color:#1f1e1e;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.btn:hover{
+  background-color: black;
+}
+h1, h2, h3 {
+  color: #222;
+  margin-bottom: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  margin-top: 10px;
+}
+
+hr{
+    color: rgb(143, 144, 147);
+}
+
+form input {
+  padding: 8px;
+  margin-top: 5px;
+  background-color: rgb(143, 144, 147);
+  border: 1px ;
+  border-radius: 4px;
+}
+
+.btn {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #333;
+  color: rgb(144, 141, 141);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
